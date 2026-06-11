@@ -1,0 +1,7 @@
+echo "services:" > docker-compose.yml
+echo " debian-desktop:" >> docker-compose.yml
+echo " image: lscr.io/linuxserver/webtop:debian-xfce" >> docker-compose.yml
+echo " container_name: debian_gui" >> docker-compose.yml
+echo " privileged: true" >> docker-compose.yml
+echo " ports:" >> docker-compose.yml
+echo " - '6080:3000'" >> docker-compose.yml
